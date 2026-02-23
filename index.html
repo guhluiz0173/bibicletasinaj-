@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroVelo | Bicicletas Premium</title>
+    <style>
+        /* Variáveis de Cores */
+        :root {
+            --cor-fundo: #0a0a0a;
+            --cor-texto: #f4f4f4;
+            --cor-destaque: #d4af37; /* Dourado Premium */
+            --cor-secundaria: #1f1f1f;
+        }
+
+        /* Reset Básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: rgba(10, 10, 10, 0.95);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--cor-texto);
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: var(--cor-destaque);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--cor-texto);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--cor-destaque);
+        }
+
+        /* Seção Hero */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 40px;
+            color: #ccc;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            background-color: var(--cor-destaque);
+            color: var(--cor-fundo);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 3px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #e5c158;
+            transform: translateY(-2px);
+        }
+
+        /* Seção de Modelos */
+        .modelos {
+            padding: 100px 50px;
+            text-align: center;
+        }
+
+        .modelos h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--cor-destaque);
+        }
+
+        .grid-modelos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card-modelo {
+            background-color: var(--cor-secundaria);
+            border-radius: 5px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card-modelo:hover {
+            transform: translateY(-10px);
+            border-color: var(--cor-destaque);
+        }
+
+        .card-modelo img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .info-modelo {
+            padding: 25px;
+        }
+
+        .info-modelo h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .info-modelo p {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .preco {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--cor-destaque);
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #050505;
+            border-top: 1px solid #222;
+        }
+
+        footer p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Aero<span>Velo</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#tecnologia">Tecnologia</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h1>A PERFEIÇÃO EM DUAS RODAS</h1>
+            <p>Engenharia de precisão, fibra de carbono aeroespacial e design implacável. Descubra a nova fronteira do ciclismo de alta performance.</p>
+            <a href="#modelos" class="btn">Explorar Coleção</a>
+        </section>
+
+        <section id="modelos" class="modelos">
+            <h2>Nossas Máquinas</h2>
+            <div class="grid-modelos">
+                
+                <div class="card-modelo">
+                    <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bicicleta de Estrada AeroVelo V1">
+                    <div class="info-modelo">
+                        <h3>V1 Apex</h3>
+                        <p>O ápice da aerodinâmica. Quadro em carbono ultra-leve com transmissão eletrônica sem fio para máxima eficiência no asfalto.</p>
+                        <span class="preco">R$ 45.900</span>
+                    </div>
+                </div>
+
+                <div class="card-modelo">
+                    <img src="https://images.unsplash.com/photo-1576435728678-68ce0f6eb35a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bicicleta Gravel AeroVelo G-Trek">
+                    <div class="info-modelo">
+                        <h3>G-Trek Terra</h3>
+                        <p>Domine qualquer terreno. Geometria gravel progressiva, absorção de impacto integrada e folga para pneus de até 50mm.</p>
+                        <span class="preco">R$ 38.500</span>
+                    </div>
+                </div>
+
+                <div class="card-modelo">
+                    <img src="https://images.unsplash.com/photo-1544158913-912a20b00eb8?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bicicleta Urbana Premium">
+                    <div class="info-modelo">
+                        <h3>City Stealth</h3>
+                        <p>A elegância urbana. Motor de assistência elétrica oculto no quadro, correia de carbono e design minimalista e furtivo.</p>
+                        <span class="preco">R$ 52.000</span>
+                    </div>
+                </div>
